@@ -1,6 +1,6 @@
 cask "mac-updater" do
-  version "1.0.1"
-  sha256 "3dfacc3579024e6a6dcdfd64e09863dc3cd089eb6cbed04bd6e2f9dea7dd1d86"
+  version "1.1.0"
+  sha256 "e3016107238710038a4c5c64e545932b96b7a1f36f1cec6f908e41f00dec1a8e"
 
   url "https://github.com/gmllt/mac-update/releases/download/v#{version}/Mac-Updater-arm64.zip"
   name "Mac Updater"
