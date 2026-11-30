@@ -1,6 +1,6 @@
 cask "mac-updater" do
-  version "1.2.0"
-  sha256 "9ec7fef756a8604928a794af877835d81b3b762606225e454ab903b7a4e845f3"
+  version "1.3.1"
+  sha256 "8694b961f6f216c9ad70fbbb07503108261cdb4af3fc2f3ccdf86508c96ded21"
 
   url "https://github.com/gmllt/upmantle/releases/download/v#{version}/Upmantle-arm64.zip"
   name "Upmantle"
