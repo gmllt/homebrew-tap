@@ -14,4 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Ruby syntax
-        run: ruby -c Casks/mac-updater.rb
+        run: ruby -c Casks/upmantle.rb
+      - name: Rename targets
+        run: |
+          ruby -rjson -e 'JSON.parse(File.read("cask_renames.json")).each { |old, target| abort("Invalid cask rename") unless File.file?("Casks/#{target}.rb") && !File.exist?("Casks/#{old}.rb") }'

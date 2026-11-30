@@ -1,4 +1,4 @@
-cask "mac-updater" do
+cask "upmantle" do
   version "1.3.1"
   sha256 "8694b961f6f216c9ad70fbbb07503108261cdb4af3fc2f3ccdf86508c96ded21"
 
