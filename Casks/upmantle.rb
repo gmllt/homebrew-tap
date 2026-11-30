@@ -1,6 +1,6 @@
 cask "upmantle" do
-  version "1.4.0"
-  sha256 "a8e81ff7a8708761ff2b1bd9396cc76988de907e3e871f0f0c35cd289fc0e65e"
+  version "1.4.1"
+  sha256 "851c3710188f2754b98e2815077b041ba94700cac9d9ce0fa12d7808e6e87b90"
 
   url "https://github.com/gmllt/upmantle/releases/download/v#{version}/Upmantle-arm64.zip"
   name "Upmantle"
