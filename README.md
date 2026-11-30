@@ -1,46 +1,38 @@
-# Homebrew Tap — Mac Updater
+# Homebrew Tap — Upmantle
 
-Installez [Mac Updater](https://github.com/gmllt/mac-update), une application macOS pour centraliser les mises à jour de vos logiciels et le nettoyage de vos caches.
+Installez [Upmantle](https://github.com/gmllt/upmantle), l’application native macOS pour vérifier les mises à jour de vos logiciels et nettoyer leurs caches.
 
-**Prérequis :** Mac Apple Silicon, macOS 14 ou version ultérieure et Homebrew.
+Mac Apple Silicon, macOS 14 ou version ultérieure et Homebrew requis.
 
 ## Installation
 
 ```sh
 brew tap gmllt/tap
+brew trust --tap gmllt/tap
 brew install --cask gmllt/tap/mac-updater
 ```
 
-Si Homebrew demande d’autoriser le cask après consultation de son contenu :
-
-```sh
-brew trust --cask gmllt/tap/mac-updater
-brew install --cask gmllt/tap/mac-updater
-```
-
-Le cask installe l’application et sa commande Terminal.
-
-## Utilisation
+Le cask garde le nom `mac-updater` ; il installe **Upmantle** et la commande `upmantle`.
 
 Ouvrir l’application :
 
 ```sh
-open -a "Mac Updater"
+open -a Upmantle
 ```
 
-Prévisualiser les opérations depuis le Terminal :
+Si macOS bloque l’ouverture, après téléchargement depuis ce projet :
 
 ```sh
-mac-updater --dry-run
+xattr -dr com.apple.quarantine "/Applications/Upmantle.app"
+open "/Applications/Upmantle.app"
 ```
 
-Mettre à jour tous les éléments autorisés sans confirmation interactive :
+## Depuis le Terminal
 
 ```sh
-mac-updater --all --yes
+upmantle --dry-run
+upmantle --all --yes
 ```
-
-Consultez le [guide d’utilisation](https://github.com/gmllt/mac-update#readme) pour la sélection des mises à jour, le nettoyage et les paramètres.
 
 ## Mise à jour
 
@@ -55,8 +47,6 @@ brew upgrade --cask gmllt/tap/mac-updater
 brew uninstall --cask gmllt/tap/mac-updater
 ```
 
-Vos paramètres, votre historique et vos journaux sont conservés.
+Les paramètres, l’historique et les journaux sont conservés.
 
-## Assistance
-
-Signalez les problèmes dans les [issues de Mac Updater](https://github.com/gmllt/mac-update/issues).
+[Guide d’utilisation](https://github.com/gmllt/upmantle#readme) · [Signaler un problème](https://github.com/gmllt/upmantle/issues)
